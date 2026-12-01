@@ -11,25 +11,25 @@
   "theme_color": "#111111",
   "icons": [
     {
-      "src": "appicon/november-2e591815-any-192.png",
+      "src": "appicon/december-8c93450f-any-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "appicon/november-2e591815-any-512.png",
+      "src": "appicon/december-8c93450f-any-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "appicon/november-2e591815-maskable-192.png",
+      "src": "appicon/december-8c93450f-maskable-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "appicon/november-2e591815-maskable-512.png",
+      "src": "appicon/december-8c93450f-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
